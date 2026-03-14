@@ -1,0 +1,118 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f4f4f4;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+header{
+background:#333;
+color:white;
+padding:15px 0;
+}
+
+nav{
+width:90%;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-size:16px;
+}
+
+/* HERO SECTION */
+
+#home{
+text-align:center;
+padding:60px 20px;
+background:#00adb5;
+color:white;
+}
+
+/* ABOUT */
+
+#about{
+padding:40px;
+text-align:center;
+}
+
+#about img{
+width:200px;
+margin-top:15px;
+border-radius:10px;
+}
+
+/* PROJECTS */
+
+#projects{
+padding:40px;
+text-align:center;
+}
+
+.project-card{
+background:white;
+width:300px;
+margin:auto;
+padding:15px;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.project-card img{
+width:100%;
+border-radius:5px;
+}
+
+/* CONTACT */
+
+#contact{
+padding:40px;
+width:300px;
+margin:auto;
+}
+
+#contact input,
+#contact textarea{
+width:100%;
+padding:8px;
+margin:8px 0;
+}
+
+button{
+padding:8px 15px;
+background:#00adb5;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:30px;
+}
